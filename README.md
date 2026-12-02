@@ -2,11 +2,15 @@
 
 **Course:** CN4001 Software Development  
 **Milestone:** 2, working Java code  
-**Team:** Donut Redeem It  
+**Original presentation team:** Donut Redeem It  
+**Milestone 2 sole student contributor:** Ali Maged Elbaz  
+**Student ID (EUE):** 25101791  
+**UEL student email:** u3207362@uel.ac.uk  
+**Student contribution note:** This Milestone 2 submission was prepared and submitted by Ali Maged Elbaz alone. No other student group members contributed to this milestone.  
 **Customer:** NU sparkling water (university prototype)
 
 ## Overview
-Following an interview with the NU team, we changed our earlier customer-ordering proposal (NU Connect) into **NU Stock**, a small internal inventory application. NU currently tracks supplies through Excel. This offline Java console prototype offers a straightforward way for staff to record stock changes, see movement history and identify low stock. It uses **fictional test data**, not NU's confidential records, and is not an official production system.
+Following an interview with the NU team, the original student group changed its earlier customer-ordering proposal (NU Connect) into **NU Stock**, a small internal inventory application. NU currently tracks supplies through Excel. This offline Java console prototype offers a straightforward way for staff to record stock changes, see movement history and identify low stock. It uses **fictional test data**, not NU's confidential records, and is not an official production system.
 
 ## How to run
 Requires Java JDK 11+ and no external libraries. Run these commands from the repository root:
