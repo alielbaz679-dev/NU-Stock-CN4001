@@ -1,12 +1,12 @@
 # NU Stock: Inventory Tracking Application
 
 **Course:** CN4001 Software Development  
-**Milestone:** 2, working Java code  
+**Project stage:** FINAL  
 **Original presentation team:** Donut Redeem It  
-**Milestone 2 sole student contributor:** Ali Maged Elbaz  
+**Working-code contributor:** Ali Maged Elbaz  
 **Student ID (EUE):** 25101791  
 **UEL student email:** u3207362@uel.ac.uk  
-**Student contribution note:** This Milestone 2 submission was prepared and submitted by Ali Maged Elbaz alone. No other student group members contributed to this milestone.  
+**Student contribution note:** The working-code submission was prepared and submitted by Ali Maged Elbaz alone. No other student group members contributed to this milestone.  
 **Customer:** NU sparkling water (university prototype)
 
 ## Overview
