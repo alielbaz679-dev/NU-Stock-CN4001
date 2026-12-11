@@ -74,7 +74,7 @@ Choose **2 Forgot password** from the sign-in menu. Enter the username and saved
 
 
 ## Final menu additions
-10 searches by product name. 11 allows a manager to enter a verified physical count and mandatory reason.
+10 searches by product name or exact product ID. 11 allows a manager to enter a verified physical count and mandatory reason.
 
 ## Final submission
 The lecturer's brief calls for an update to the existing Milestone 2 repository and its link to the TA. This local ZIP is ready for review. Keep live inventory, account records and recovery codes private.
