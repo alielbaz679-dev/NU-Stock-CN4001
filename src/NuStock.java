@@ -316,10 +316,12 @@ public class NuStock {
     }
 
     private static void searchStock() throws IOException {
-        String term = readProductName("Part of the product name (2 or more characters): ").toLowerCase(java.util.Locale.ROOT);
+        System.out.print("Product name or ID: ");
+        String term = readLine().trim().toLowerCase(java.util.Locale.ROOT);
         boolean found = false;
         for (Product product : loadProducts()) {
-            if (product.name.toLowerCase(java.util.Locale.ROOT).contains(term)) {
+            if (Integer.toString(product.id).equals(term)
+                    || (term.length() >= 2 && product.name.toLowerCase(java.util.Locale.ROOT).contains(term))) {
                 System.out.printf("%d | %s | %d cases | minimum %d%n", product.id, product.name, product.quantity, product.min);
                 found = true;
             }
